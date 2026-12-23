@@ -1,0 +1,70 @@
+/* Identidade AAC: papel #ECECEB, grafite #201E1D, cinza #6B6663, filete #CFCECD.
+   O vermelho #EC3013 aparece uma única vez, no filete da marca (imagem da abertura). */
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--papel:#ECECEB;--grafite:#201E1D;--cinza:#5F5A57;--filete:#CFCECD}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--grafite);font:400 17px/1.6 Archivo,"Archivo Narrow","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+h2{font-size:clamp(26px,3vw,34px);font-weight:500;line-height:1.15;letter-spacing:-.015em}
+h3{font-size:21px;font-weight:600;line-height:1.25}
+nav,.abertura,section,footer{padding-inline:max(5vw,20px,calc((100vw - 1200px)/2))}
+
+.pular{position:absolute;left:-999px;background:#fff;padding:12px 16px;z-index:1}
+.pular:focus{left:12px;top:12px}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+header{background:#201E1D;color:#fff}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;column-gap:32px;padding-block:14px}
+nav ul{display:flex;flex-wrap:wrap;column-gap:28px}
+nav a{display:inline-block;padding-block:10px;text-decoration:none;font-size:16px}
+nav a:hover{text-decoration:underline}
+nav .nome{font-weight:500}
+
+.abertura{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:24px;min-height:min(74vh,680px)}
+.abertura img{display:block;width:min(100%,560px);height:auto;margin-left:auto}
+h1{font-size:clamp(36px,5.2vw,64px);font-weight:500;line-height:1.05;letter-spacing:-.02em;max-width:11em}
+.abertura p{margin-top:24px;font-size:20px;line-height:1.45;max-width:27em}
+.abertura .lugar{margin-top:12px;font-size:17px;color:#C9C6C4}
+
+section{padding-block:clamp(56px,8vw,104px)}
+section h2{margin-bottom:36px}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;border-top:2px solid var(--grafite);padding-top:28px}
+.tres p{margin-top:12px;color:var(--cinza)}
+.tres ul{margin-top:20px}
+.tres li{padding-block:10px;border-top:1px solid var(--filete);line-height:1.4}
+
+#advogados{background:#fff}
+/* Três hastes iguais sob uma trave: nenhum advogado é destacado. */
+.portico{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);border-top:14px solid var(--grafite);padding-top:clamp(16px,3vw,40px)}
+.portico article{background:var(--grafite);color:#fff;min-height:clamp(260px,30vw,360px);padding:clamp(18px,2.2vw,28px);display:flex;flex-direction:column;justify-content:flex-end}
+.portico h3{font-size:clamp(20px,2vw,25px);font-weight:500}
+.portico p{margin-top:10px;color:#C9C6C4}
+
+.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.duas article{border-top:2px solid var(--grafite);padding-top:22px}
+address{font-style:normal;margin-top:10px}
+.duas a{display:inline-block;padding-block:10px;margin-top:6px}
+
+footer{background:var(--grafite);color:#fff;padding-block:clamp(56px,7vw,88px) 40px}
+footer>p{margin-top:16px;color:#C9C6C4}
+.insta{display:inline-block;font-size:clamp(34px,5vw,56px);font-weight:500;line-height:1.3;letter-spacing:-.02em}
+.aviso{margin-top:64px;padding-top:22px;border-top:1px solid #55504D;font-size:14px;line-height:1.55;color:#C9C6C4}
+.aviso p{max-width:70ch}
+
+@media(max-width:760px){
+  .tres{grid-template-columns:minmax(0,1fr);gap:44px}
+}
+@media(max-width:600px){
+  .duas,.portico,.abertura{grid-template-columns:minmax(0,1fr)}
+  .abertura{gap:44px;padding-block:28px 48px;min-height:0}
+  .abertura img{width:210px;margin-left:0}
+  .portico{gap:12px;padding-top:12px}
+  .portico article{min-height:150px}
+}
+@media(max-width:420px){nav ul{column-gap:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
