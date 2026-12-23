@@ -51,8 +51,9 @@ address{font-style:normal;margin-top:10px}
 .duas a{display:inline-block;padding-block:10px;margin-top:6px}
 
 footer{background:var(--grafite);color:#fff;padding-block:clamp(56px,7vw,88px) 40px}
-footer>p{margin-top:16px;color:#C9C6C4}
-.insta{display:inline-block;font-size:clamp(34px,5vw,56px);font-weight:500;line-height:1.3;letter-spacing:-.02em}
+.redes{display:flex;flex-wrap:wrap;gap:28px clamp(40px,8vw,120px);margin-top:16px}
+.redes p{color:#C9C6C4}
+.redes a{display:inline-block;font-size:clamp(34px,5vw,56px);font-weight:500;line-height:1.3;letter-spacing:-.02em}
 .aviso{margin-top:64px;padding-top:22px;border-top:1px solid #55504D;font-size:14px;line-height:1.55;color:#C9C6C4}
 .aviso p{max-width:70ch}
 
